@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WidgetStackSound</string>
+    <string name="accessibility_service_description">Widget Stack diagnostic listener</string>
+</resources>
